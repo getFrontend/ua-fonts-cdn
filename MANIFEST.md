@@ -10,6 +10,7 @@ This repository hosts **open-license** (`OFL-1.1`, `CC-BY-4.0`, `CC-BY-SA-4.0`, 
 | `brinky-mono` | Brinky Mono | `OFL-1.1` | `fonts/brinky-mono/BrinkyMono-Basic.woff2` | https://fontesk.com/brinky-mono-font/ |
 | `dr-refunk-free` | DR Refunk FREE | `CC-BY-ND-4.0` | `fonts/dr-refunk-free/Refunk-BlackFree.woff2` | https://rentafont.com.ua/fonts/dr-refunk-free |
 | `e-ukraine` | e-Ukraine (та Head) | `CC-BY-4.0` | `fonts/e-ukraine/e-Ukraine-Regular.woff2` | https://thedigital.gov.ua/fonts |
+| `grunt-grotesk` | Grunt Grotesk | `OFL-1.1` | `fonts/grunt-grotesk/GruntGrotesk-Bold.woff2` | https://rentafont.com.ua/fonts/grunt-grotesk |
 | `kyiv-region-type` | Kyiv Region Type | `OFL-1.1` | `fonts/kyiv-region-type/KyivRegion-Regular.woff2` | https://rentafont.com.ua/fonts/kyiv-region-type |
 | `kyiv-type-sans` | Kyiv*Type Sans | `CC-BY-ND-4.0` | `fonts/kyiv-type-sans/KyivTypeSans-Regular.woff2` | https://rentafont.com.ua/fonts/kyiv-type-sans |
 | `kyiv-type-serif` | Kyiv*Type Serif | `CC-BY-ND-4.0` | `fonts/kyiv-type-serif/KyivTypeSerif-Regular.woff2` | https://rentafont.com.ua/fonts/kyiv-type-serif |
@@ -22,5 +23,7 @@ This repository hosts **open-license** (`OFL-1.1`, `CC-BY-4.0`, `CC-BY-SA-4.0`, 
 | `namu-modernism` | NAMU Modernism | `CC-BY-ND-4.0` | `fonts/namu-modernism/NAMU-1990.woff2` | https://rentafont.com.ua/fonts/namu-modernism |
 | `namu-old-style` | NAMU Old Style | `CC-BY-ND-4.0` | `fonts/namu-old-style/NAMU-1750.woff2` | https://rentafont.com.ua/fonts/namu-old-style |
 | `namu-pro` | NAMU Pro | `CC-BY-ND-4.0` | `fonts/namu-pro/NAMU-Pro.woff2` | https://rentafont.com.ua/fonts/namu-pro |
+| `nastup` | NASTUP (Basic, Soft) | `OFL-1.1` | `fonts/nastup/Nastup-Basic.woff2` | https://rentafont.com.ua/fonts/nastup |
 | `nyght-serif` | Nyght Serif | `OFL-1.1` | `fonts/nyght-serif/NyghtSerif-Regular.woff2` | https://www.tunera.xyz/fonts/nyght-serif/ |
 | `rutenia` | Rutenia (серія) | `CC-BY-SA-4.0` | `fonts/rutenia/Rutenia2008VasylChebanyk.woff2` | https://abetkarutenia.com.ua/fonts/ |
+| `uaf-memory` | UAF Memory | `CC-BY-ND-4.0` | `fonts/uaf-memory/UAFMemory-CompactRegular.woff2` | https://rentafont.com.ua/fonts/uaf-memory |
